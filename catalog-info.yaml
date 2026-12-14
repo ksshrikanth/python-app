@@ -5,7 +5,7 @@ metadata:
   description: Displays the time
   annotations:
     github.com/project-slug: ksshrikanth/python-app
-  
+    backstage.io/techdocs-ref: dir:.  
 spec:
   type: service
   owner: development
